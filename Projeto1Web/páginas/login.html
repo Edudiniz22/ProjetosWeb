@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Comércio Ibiporã</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <h1>Login de Acesso</h1>
+      <p class="subtitle">Acesse a página principal do portal comercial.</p>
+    </div>
+  </header>
+
+  <main class="container page-form">
+    <section class="card form-card">
+      <h2>Entrar</h2>
+      <p>Use seu e-mail e senha para acessar o portal.</p>
+      <form action="index.html" method="get" class="form-grid">
+        <label for="login-email">E-mail</label>
+        <input id="login-email" name="login-email" type="email" placeholder="email@exemplo.com" required>
+
+        <label for="login-senha">Senha</label>
+        <input id="login-senha" name="login-senha" type="password" placeholder="Senha" required>
+
+        <button type="submit" class="button-primary">Entrar</button>
+      </form>
+      <p class="small-text">Ainda não tem conta? <a href="cadastro.html">Cadastre-se aqui</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Portal do comércio local de Ibiporã.</p>
+      <nav class="footer-nav">
+        <a href="cadastro.html">Cadastrar</a>
+        <a href="index.html">Página principal</a>
+        <a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener">Validador CSS</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

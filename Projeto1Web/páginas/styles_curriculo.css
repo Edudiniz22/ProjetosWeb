@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;1,400&family=Montserrat:wght@400;700&display=swap');
+
+/* Estilo global */
+:root {
+  --bg-dark: #0f172a;
+  --bg-panel: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.12);
+  --text-light: #e5e5f7;
+  --text-muted: #a8b2d1;
+  --accent: #fca311;
+  --accent-soft: rgba(252, 163, 17, 0.12);
+  --section-bg: rgba(255, 255, 255, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body.page-body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(252, 163, 17, 0.16), transparent 28%),
+              linear-gradient(180deg, #0c1221 0%, #10162c 100%);
+  color: var(--text-light);
+  font-family: 'Montserrat', Arial, sans-serif;
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#main-header {
+  padding: 32px 24px 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.15);
+}
+
+.name-title {
+  margin: 0.35rem 0;
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-decoration: underline var(--accent);
+  text-underline-offset: 0.5rem;
+  color: var(--accent);
+}
+
+.profile-photo {
+  display: block;
+  margin: 0 auto 16px;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.profile-figure {
+  text-align: center;
+  margin: 32px auto 0;
+  max-width: 280px;
+}
+
+.profile-figure figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.contact-info {
+  display: inline-block;
+  text-align: left;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.info-list li {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.info-list li::before {
+  content: '•';
+  color: var(--accent);
+  font-size: 1.2rem;
+  line-height: 0;
+}
+
+.contact-item {
+  color: var(--text-light);
+}
+
+section.section-box {
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 26px 28px;
+  border-radius: 24px;
+  background-color: var(--section-bg);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.section-title {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.75rem;
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.section-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 0.85rem;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.skills-list,
+.hobbies-list,
+.links-list {
+  padding-left: 1.3rem;
+}
+
+.skills-list li,
+.hobbies-list li,
+.links-list li {
+  margin-bottom: 10px;
+}
+
+.education-card {
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid rgba(252, 163, 17, 0.25);
+  background: rgba(252, 163, 17, 0.08);
+}
+
+.education-title {
+  margin: 0 0 8px;
+  font-style: oblique;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.highlight-text {
+  color: #a8dadc;
+  font-style: italic;
+  padding: 16px;
+  border-left: 4px solid var(--accent);
+}
+
+.links-list a.social-link {
+  color: #ffd166;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.links-list a.social-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+footer#footer-section {
+  padding: 20px 24px 32px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  border-top: 1px solid var(--border);
+}
+
+.footer-note {
+  margin: 0;
+  font-size: 0.95rem;
+  font-style: oblique;
+  color: var(--text-muted);
+}
+
+a[target="_blank"] {
+  transition: color 0.2s ease;
+}
+
+ol li,
+ul li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 720px) {
+  section.section-box {
+    margin: 20px 16px;
+    padding: 22px;
+  }
+
+  .profile-figure {
+    max-width: 220px;
+  }
+
+  .name-title {
+    font-size: 2.2rem;
+  }
+}
