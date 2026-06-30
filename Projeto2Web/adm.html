@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administração</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <span class="logo-icon">🛠️</span>
+        <div>
+          <h1>Administração</h1>
+          <p class="subtitle">Cadastro de usuários e gestão de armazenamento local</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="adm.html">Adm</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-form">
+    <section class="card form-card">
+      <h2>Cadastrar Usuário</h2>
+      <form id="userForm" class="form-grid">
+        <label for="name">Nome do usuário</label>
+        <input type="text" id="name" name="name" placeholder="Digite o nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="Digite o e-mail" required>
+
+        <div class="buttons-row">
+          <button type="submit" class="button-primary" id="registerButton">Cadastrar</button>
+          <button type="button" class="button-secondary" id="clearButton">Limpar campos</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="search-row form-grid">
+        <label for="search">Pesquisar</label>
+        <input type="search" id="search" placeholder="Pesquisar por nome ou e-mail">
+      </div>
+      <div class="actions-row">
+        <button type="button" class="button-secondary" id="deleteAllButton">Excluir todos</button>
+      </div>
+      <section>
+        <h2>Usuários cadastrados</h2>
+        <ul id="userList" class="user-list"></ul>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <p>Lista de usuários gravada no navegador usando Local Storage.</p>
+        <span class="footer-note">Funcionalidade com pesquisa, exclusão e cadastro dinâmico.</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="adm.html">Adm</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
